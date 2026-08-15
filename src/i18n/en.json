@@ -1,0 +1,34 @@
+{
+  "nav": {
+    "home": "Home",
+    "war": "War",
+    "build": "Build",
+    "economy": "Economy",
+    "players": "Players",
+    "militaryUnit": "Military Unit",
+    "country": "Country",
+    "settings": "Settings",
+    "comingNext": "Coming next"
+  },
+  "home": {
+    "title": "Home",
+    "accountSummary": "Account Summary",
+    "currentWar": "Current War",
+    "primaryRecommendation": "Primary Recommendation",
+    "followUp": "Follow-up Recommendations",
+    "avoidForNow": "Avoid For Now",
+    "noWarSelected": "No war selected yet.",
+    "enterHandle": "Enter your War Era handle"
+  },
+  "common": {
+    "dataUnavailable": "Data unavailable",
+    "loading": "Loading",
+    "clear": "Clear",
+    "edit": "Edit"
+  },
+  "settings": {
+    "language": "Language",
+    "accountHandle": "Account handle",
+    "clearLocalData": "Clear local data"
+  }
+}

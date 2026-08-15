@@ -1,0 +1,224 @@
+{
+  "dates": {
+    "lastConnectionAt": "<isoTimestamp>",
+    "lastNotificationsCheckAt": "<isoTimestamp>",
+    "lastCountryMessageCheckAt": "<isoTimestamp>",
+    "lastGlobalMessageCheckAt": "<isoTimestamp>",
+    "lastEventsCheckAt": "<isoTimestamp>",
+    "lastWorkOfferApplications": [
+      "<isoTimestamp>"
+    ],
+    "lastHiresAt": [
+      "<isoTimestamp>"
+    ],
+    "lastWorkAt": "<isoTimestamp>",
+    "lastCompanyJoinedAt": "<isoTimestamp>",
+    "lastDailyRewardClaimedAt": "<isoTimestamp>"
+  },
+  "leveling": {
+    "level": 4,
+    "totalXp": 330,
+    "dailyXpLeft": 100,
+    "availableSkillPoints": 1,
+    "spentSkillPoints": 15,
+    "totalSkillPoints": 16,
+    "freeReset": 2
+  },
+  "_id": "<userId>",
+  "username": "USERNAME",
+  "country": "<country>",
+  "isActive": true,
+  "skills": {
+    "energy": {
+      "level": 2,
+      "value": 50,
+      "weapon": null,
+      "equipment": null,
+      "overflow": null,
+      "limited": null,
+      "total": 50,
+      "totalAfterSoftCap": null,
+      "currentBarValue": 50,
+      "hourlyBarRegen": 5
+    },
+    "health": {
+      "level": 0,
+      "value": 100,
+      "weapon": null,
+      "equipment": null,
+      "overflow": null,
+      "limited": null,
+      "total": 100,
+      "totalAfterSoftCap": null,
+      "currentBarValue": 100,
+      "hourlyBarRegen": 10
+    },
+    "hunger": {
+      "level": 0,
+      "value": 4,
+      "weapon": null,
+      "equipment": null,
+      "overflow": null,
+      "limited": null,
+      "total": 4,
+      "totalAfterSoftCap": null,
+      "currentBarValue": 4,
+      "hourlyBarRegen": 0.4
+    },
+    "attack": {
+      "level": 0,
+      "ammoPercent": 10,
+      "buffsPercent": 0,
+      "debuffsPercent": 0,
+      "militaryRankPercent": 0.75,
+      "value": 100,
+      "weapon": 52,
+      "equipment": null,
+      "overflow": null,
+      "limited": null,
+      "total": 168,
+      "totalAfterSoftCap": null
+    },
+    "companies": {
+      "level": 0,
+      "value": 2,
+      "weapon": null,
+      "equipment": null,
+      "overflow": null,
+      "limited": null,
+      "total": 2,
+      "totalAfterSoftCap": null
+    },
+    "entrepreneurship": {
+      "level": 2,
+      "value": 40,
+      "weapon": null,
+      "equipment": null,
+      "overflow": null,
+      "limited": null,
+      "total": 40,
+      "totalAfterSoftCap": null,
+      "currentBarValue": 40,
+      "hourlyBarRegen": 4
+    },
+    "production": {
+      "level": 3,
+      "value": 19,
+      "weapon": null,
+      "equipment": null,
+      "overflow": null,
+      "limited": null,
+      "total": 19,
+      "totalAfterSoftCap": null,
+      "currentBarValue": 10,
+      "hourlyBarRegen": 1.9
+    },
+    "criticalChance": {
+      "level": 0,
+      "value": 10,
+      "weapon": 6,
+      "equipment": null,
+      "overflow": null,
+      "limited": null,
+      "total": 16,
+      "totalAfterSoftCap": null
+    },
+    "criticalDamages": {
+      "level": 0,
+      "value": 100,
+      "weapon": null,
+      "equipment": 17,
+      "overflow": null,
+      "limited": null,
+      "total": 117,
+      "totalAfterSoftCap": null
+    },
+    "armor": {
+      "level": 0,
+      "value": null,
+      "weapon": null,
+      "equipment": 18,
+      "overflow": null,
+      "limited": null,
+      "total": 18,
+      "totalAfterSoftCap": 31
+    },
+    "precision": {
+      "level": 0,
+      "value": 50,
+      "weapon": null,
+      "equipment": null,
+      "overflow": null,
+      "limited": null,
+      "total": 50,
+      "totalAfterSoftCap": null
+    },
+    "dodge": {
+      "level": 0,
+      "value": null,
+      "weapon": null,
+      "equipment": 1,
+      "overflow": null,
+      "limited": null,
+      "total": 1,
+      "totalAfterSoftCap": 2
+    },
+    "lootChance": {
+      "level": 2,
+      "value": 9,
+      "weapon": null,
+      "equipment": null,
+      "overflow": null,
+      "limited": null,
+      "total": 9,
+      "totalAfterSoftCap": null
+    },
+    "management": {
+      "level": 0,
+      "value": 4,
+      "weapon": null,
+      "equipment": null,
+      "overflow": null,
+      "limited": null,
+      "total": 4,
+      "totalAfterSoftCap": null
+    }
+  },
+  "militaryRank": 4,
+  "createdAt": "<isoTimestamp>",
+  "stats": {
+    "damagesCount": 2589
+  },
+  "rankings": {
+    "userDamages": {
+      "value": 2589,
+      "rank": 12111,
+      "tier": "bronze"
+    },
+    "weeklyUserDamages": {
+      "value": 2589,
+      "rank": 10581,
+      "tier": "bronze"
+    },
+    "userWealth": {
+      "value": 303.986,
+      "rank": 13695,
+      "tier": "bronze"
+    },
+    "userLevel": {
+      "value": 330,
+      "rank": 12000,
+      "tier": "bronze"
+    },
+    "userReferrals": {
+      "value": 0,
+      "rank": 1424,
+      "tier": "platinum"
+    },
+    "userCasesOpened": {
+      "value": 8,
+      "rank": 11772,
+      "tier": "bronze"
+    }
+  }
+}
